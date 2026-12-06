@@ -1,0 +1,6 @@
+{
+  "name": "SocketScope",
+  "description": "Real-time WebSocket inspector, message composer, payload debugger, and performance monitoring platform for developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
